@@ -66,3 +66,4 @@ If the machine you're attempting privesc on cannot reach GitHub to download the 
 Дополнительное изменение 3 в branch1
 второй клон: изменение 1 в branch1
 второй клон: изменение 2 в branch1
+второй клон: изменение 3 в branch1
